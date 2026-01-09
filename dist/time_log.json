@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-01-09T10:27:10.170266",
+        "internet_time": "2026-01-09T10:27:10.192347",
+        "local_time_before": "2026-01-09T10:27:10.041818",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:27:11.559313",
+        "internet_time": "2026-01-09T10:27:11.590385",
+        "local_time_before": "2026-01-09T10:27:11.507149",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:27:34.838544",
+        "internet_time": "2026-01-09T10:27:34.777830",
+        "local_time_before": "2026-01-08T10:27:30.212291",
+        "synced": true
+    }
+]

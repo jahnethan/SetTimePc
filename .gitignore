@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.json
+!last_known.json
+# Keep last_known.json? Actually user data should probably be ignored, but for now I'll ignore logs.
+time_log.json
+last_known.json

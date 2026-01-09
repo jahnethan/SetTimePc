@@ -1,0 +1,140 @@
+[
+    {
+        "timestamp": "2025-01-01T10:00:00",
+        "internet_time": "2025-01-01T10:00:00",
+        "local_time_before": "2025-01-01T10:00:00",
+        "synced": true
+    },
+    {
+        "timestamp": "2026-01-09T09:52:30.169802",
+        "internet_time": "2026-01-09T09:52:30.296521",
+        "local_time_before": "2026-01-09T09:52:30.091476",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:34.489741",
+        "internet_time": "2026-01-09T09:52:34.624259",
+        "local_time_before": "2026-01-09T09:52:34.406766",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:42.470197",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:42.465142",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:45.574238",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:45.573236",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:46.497726",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:46.495560",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:47.285303",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:47.283303",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:48.553284",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:48.550704",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:49.825515",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:49.822514",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:52:50.970366",
+        "internet_time": null,
+        "local_time_before": "2026-01-09T09:52:50.964313",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-07T09:53:10.790420",
+        "internet_time": null,
+        "local_time_before": "2026-01-07T09:53:10.783549",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-07T09:53:21.630615",
+        "internet_time": null,
+        "local_time_before": "2026-01-07T09:53:21.628616",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-07T09:57:40.849706",
+        "internet_time": "2026-01-09T09:57:49.710718",
+        "local_time_before": "2026-01-07T09:57:40.610331",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:59:22.935406",
+        "internet_time": "2026-01-09T09:59:22.888579",
+        "local_time_before": "2026-01-07T09:59:13.883390",
+        "synced": true
+    },
+    {
+        "timestamp": "2026-01-09T09:59:23.421773",
+        "internet_time": "2026-01-09T09:59:23.417611",
+        "local_time_before": "2026-01-09T09:59:23.336283",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T09:59:50.489705",
+        "internet_time": "2026-01-09T09:59:50.440919",
+        "local_time_before": "2026-01-07T09:59:46.554492",
+        "synced": true
+    },
+    {
+        "timestamp": "2026-01-09T09:59:23.310000",
+        "internet_time": null,
+        "local_time_before": "2026-01-07T10:00:20.202992",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:00:50.263031",
+        "internet_time": "2026-01-09T10:00:50.215581",
+        "local_time_before": "2026-01-09T09:59:49.244208",
+        "synced": true
+    },
+    {
+        "timestamp": "2026-01-09T10:00:51.231203",
+        "internet_time": "2026-01-09T10:00:51.237452",
+        "local_time_before": "2026-01-09T10:00:51.179272",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:03:19.544631",
+        "internet_time": "2026-01-09T10:03:19.540952",
+        "local_time_before": "2026-01-09T10:03:19.442049",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:03:21.777779",
+        "internet_time": "2026-01-09T10:03:21.783827",
+        "local_time_before": "2026-01-09T10:03:21.723575",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:03:22.490565",
+        "internet_time": "2026-01-09T10:03:22.488571",
+        "local_time_before": "2026-01-09T10:03:22.435265",
+        "synced": false
+    },
+    {
+        "timestamp": "2026-01-09T10:03:35.089000",
+        "internet_time": "2026-01-09T10:03:35.040696",
+        "local_time_before": "2026-01-08T10:03:31.927744",
+        "synced": true
+    }
+]
